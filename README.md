@@ -52,6 +52,9 @@ npm run dev
 # Run linter
 npm run lint
 
+# Run Test Case
+npm vitest run
+
 # Build for production
 npm run build
 ```
