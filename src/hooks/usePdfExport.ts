@@ -118,11 +118,12 @@ export function usePdfExport() {
       };
 
       const fileName = `loan-details-${dayjs().format('YYYY-MM-DD')}.pdf`;
-      pdfMake.createPdf(docDefinition).download(fileName, () => {
-        setIsExporting(false);
-      });
+      pdfMake.createPdf(docDefinition).download(fileName);
     } catch {
       setIsExporting(false);
+    } finally {
+      setIsExporting(false);
+      
     }
   }, []);
 
