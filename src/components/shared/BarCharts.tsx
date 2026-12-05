@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react'
 import type { BarChartsProps } from '../../types/charts.types';
+import { BAR_COLORS } from '../../utils/constants';
 import {
   Bar,
   BarChart,
@@ -19,8 +20,6 @@ const createTyped = <T,>() =>
     YAxis,
     Tooltip,
   });
-
-const BAR_COLORS = ['#3b82f6', '#f97316', '#10b981'];
 
 const BarCharts = <T,>({
   data,

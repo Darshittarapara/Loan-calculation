@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calculateEMI, formatINR, generateChartsData } from './helper';
+import { calculateEMI, formatINR, generateChartsData } from '../utils/helper';
 
 describe('calculateEMI', () => {
   it('calculates monthly EMI, total payment, and 0 ending balance', () => {

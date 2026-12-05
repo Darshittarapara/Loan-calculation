@@ -1,9 +1,8 @@
 import React from 'react';
 import { Cell, Legend, Pie, PieChart, Tooltip } from 'recharts';
 import type { PieChartsProps } from '../../types/charts.types';
+import { PIE_COLORS } from '../../utils/constants';
 import { formatINR } from '../../utils/helper';
-
-const PIE_COLORS = ['#3b82f6', '#f97316', '#10b981', '#ec4899'];
 
 const PieCharts = <T,>({
   data,
