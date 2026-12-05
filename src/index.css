@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, cupcake, corporate, synthwave;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
