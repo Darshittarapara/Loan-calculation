@@ -1,5 +1,6 @@
 import React, { useMemo } from 'react'
 import type { LineChartsProps } from '../../types/charts.types';
+import { LINE_COLORS } from '../../utils/constants';
 import {
   Line,
   LineChart,
@@ -19,8 +20,6 @@ const createTyped = <T,>() =>
     YAxis,
     Tooltip,
   });
-
-const LINE_COLORS = ['#3b82f6', '#f97316', '#10b981'];
 
 const LineCharts = <T,>({
   data,
